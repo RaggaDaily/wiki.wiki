@@ -1,5 +1,5 @@
-* Postgresql
-* Pentaho
-> Data Integration
-* IBM
-> Datastage
+> Postgresql
+> Pentaho
+* Data Integration
+> IBM
+* Datastage
