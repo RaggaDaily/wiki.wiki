@@ -2,6 +2,3 @@
 
 > Pentaho
 * Data Integration
-
-> IBM
-* Datastage
