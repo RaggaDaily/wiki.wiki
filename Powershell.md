@@ -8,7 +8,6 @@ Open a new excel workbook and add a database - connection as you like. After tha
 
 I explain you step by step what you have to do.
 
-`
-# Set path to excel-source file
+`Set path to excel-source file
 $filename = 'path/to/excelsourceFile.xlsx'
 `
