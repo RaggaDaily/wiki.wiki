@@ -3,7 +3,7 @@
 
 # Excel
 
-## Refresh Excel - Spreadsheet with Pivot-Tables
+##Excel - Spreadsheets with Pivot-Tables (Load, Refresh and Store)
 
 ### Work ahead
 
