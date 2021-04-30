@@ -14,15 +14,5 @@ Open a new excel workbook and add a database - connection as you like. After tha
 
 ### Script
 
-I explain you step by step what you have to do.
+[Check Repository](https://github.com/RaggaDaily/wiki/blob/master/powershell/excel_pivot_tables_lrs.ps1)
 
-
-1. Set excel path to your workbook which you want to use.
-
-`
-$filename = 'path/to/excelsourceFile.xlsx'
-`
-
-2. 
-
-***
