@@ -2,3 +2,7 @@
 
 > Pentaho
 * Data Integration
+
+> Powershell
+* Excel
+
