@@ -14,7 +14,7 @@ Open a new excel workbook and add a database - connection as you like. After tha
 I explain you step by step what you have to do.
 
 `
-# Set Excel-Source path
+#Set Excel-Source path
 $filename = 'path/to/excelsourceFile.xlsx'
 `
 
